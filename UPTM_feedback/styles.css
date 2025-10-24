@@ -1,0 +1,255 @@
+/* Google Font - Rajdhani (Futuristic/Modern Look - User's preferred stylish font) */
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600&display=swap');
+
+body {
+    font-family: 'Rajdhani', sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #16519E;
+    color: white;
+    padding: 0; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-wrapper {
+    width: 90%; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 0; 
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    margin-right: 20px; 
+}
+
+.header-brand img {
+    height: 60px;
+    width: auto;
+    margin-right: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; 
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border: 1px solid #16519E; 
+    border-radius: 4px;
+    transition: background-color 0.3s, border-color 0.3s;
+    background-color: #2160ae;
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+}
+
+nav a:hover {
+    background-color: #ED1C24;
+    border-color: #ED1C24;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px; 
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #16519E;
+    border-bottom: 2px solid #ED1C24;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.feedback-form label {
+    display: block;
+    margin-bottom: 8px; 
+    font-weight: 600;
+    color: #555;
+}
+
+.feedback-form input[type="text"],
+.feedback-form select,
+.feedback-form textarea {
+    width: 100%;
+    padding: 14px; 
+    margin-bottom: 25px; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1.1em;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.feedback-form button {
+    background-color: #ED1C24;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s;
+    font-weight: 600;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.feedback-form button:hover {
+    background-color: #d1121b;
+}
+
+.login-form-group {
+    max-width: 65%; 
+    margin: 0 auto 25px auto;
+    text-align: left;
+}
+
+.login-form-group label {
+    display: block;
+    margin-bottom: 8px; 
+    font-weight: 600;
+    color: #555;
+}
+
+.login-form-group input[type="text"],
+.login-form-group input[type="password"] {
+    width: 100%;
+    padding: 14px; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1.1em;
+    font-family: 'Rajdhani', sans-serif;
+    
+    margin-bottom: 20px; 
+}
+
+.login-form-group button {
+    background-color: #ED1C24;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s;
+    font-weight: 600;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.login-form-group button:hover {
+    background-color: #d1121b;
+}
+
+
+footer {
+    padding: 25px 5%;
+    margin-top: 40px;
+    background-color: #16519E;
+    color: white;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.footer-contact {
+    width: 65%;
+    line-height: 1.8;
+}
+
+.footer-contact h3 {
+    margin-top: 0;
+    color: #fff;
+    font-size: 1.2em;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+}
+
+.footer-contact a {
+    color: #ED1C24;
+    text-decoration: none;
+}
+
+.footer-social {
+    width: 30%;
+    text-align: right;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    vertical-align: middle;
+    transition: transform 0.3s;
+    border-radius: 4px;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+@media (max-width: 768px) {
+    .header-wrapper {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 5%; 
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-contact, .footer-social {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .login-form-group {
+        max-width: 90%;
+    }
+}
